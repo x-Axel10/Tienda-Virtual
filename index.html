@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Tienda Virtual</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+
+<header>
+<h1>🛍️ Tienda Virtual</h1>
+</header>
+
+
+<main>
+<section id="productos" class="grid"></section>
+
+
+<aside class="carrito">
+<h2>🛒 Carrito</h2>
+<ul id="lista-carrito"></ul>
+<p class="total">Total: $<span id="total">0.00</span></p>
+</aside>
+</main>
+
+
+<!-- Modal -->
+<div id="modal" class="modal">
+<div class="modal-content">
+<span id="cerrar">&times;</span>
+<h2 id="modal-titulo"></h2>
+<img id="modal-img">
+<p id="modal-desc"></p>
+<p><strong>Precio: $<span id="modal-precio"></span></strong></p>
+<button id="btn-agregar">Agregar al carrito</button>
+</div>
+</div>
+
+
+<script src="js/api.js"></script>
+<script src="js/modal.js"></script>
+<script src="js/carrito.js"></script>
+<script src="js/main.js"></script>
+
+
+</body>
+</html>
